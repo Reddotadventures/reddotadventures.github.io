@@ -1,0 +1,2 @@
+# Serve the site byte-for-byte; never convert line endings
+web/** -text
